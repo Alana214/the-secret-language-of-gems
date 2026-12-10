@@ -1,0 +1,84 @@
+{
+  "source": "BriteCo, Jewelry, Diamond & Watch Price Index 2026, Colored Gemstone Types by Year",
+  "url": "https://brite.co/research/jewelry-diamond-watch-price-index/#:~:text=Colored%20Gemstone%20Types%20by%20Year",
+  "metric": "Percentage of colored gemstone jewelry in BriteCo's appraisal dataset",
+  "scope": "BriteCo's category includes moissanite. These figures are sample shares, not global sales.",
+  "periods": {
+    "2026-H1": [
+      [
+        "Blue sapphire",
+        "藍寶石",
+        "sapphire",
+        22.1
+      ],
+      [
+        "Emerald",
+        "祖母綠",
+        "emerald",
+        11.4
+      ],
+      [
+        "Moissanite",
+        "莫桑石",
+        "diamond",
+        9.3
+      ],
+      [
+        "Ruby",
+        "紅寶石",
+        "ruby",
+        7.1
+      ],
+      [
+        "Tanzanite",
+        "坦桑石",
+        "amethyst",
+        5.3
+      ],
+      [
+        "Blue topaz",
+        "藍色托帕石",
+        "ocean",
+        4.0
+      ]
+    ],
+    "2024": [
+      [
+        "Blue sapphire",
+        "藍寶石",
+        "sapphire",
+        21.6
+      ],
+      [
+        "Moissanite",
+        "莫桑石",
+        "diamond",
+        13.3
+      ],
+      [
+        "Emerald",
+        "祖母綠",
+        "emerald",
+        10.8
+      ],
+      [
+        "Ruby",
+        "紅寶石",
+        "ruby",
+        6.6
+      ],
+      [
+        "Tanzanite",
+        "坦桑石",
+        "amethyst",
+        5.3
+      ],
+      [
+        "Aquamarine",
+        "海藍寶石",
+        "ocean",
+        3.7
+      ]
+    ]
+  }
+}
