@@ -2,7 +2,7 @@
 
 From Feng Shui to Crystal Healing: A Cross-Cultural Study of Gemstone Symbolism and Translation
 
-Status: consolidated coding framework, 11 December 2026; student-approved decisions on 18 theme labels and seven correspondence cases. Bibliographic records verified by the student. / 統一編碼準則；學生已確認18條分類及7條翻譯模式個案，文獻書目已由學生核實。
+Status: consolidated coding framework, 11 December 2026; confirmed decisions on 18 theme labels and seven correspondence cases. Bibliographic records manually verified. / 統一編碼準則；已確認18條分類及7條翻譯模式個案，文獻書目已人工核實。
 
 ## Scope / 範圍
 Unit: one existing bilingual corpus entry; retain its ID, wording and URLs. The six themes are project-specific operational categories. / 每條雙語語料為一個單位，保留編號、原文及網址。六類為本研究自訂操作框架。
@@ -21,7 +21,7 @@ Unit: one existing bilingual corpus entry; retain its ID, wording and URLs. The 
 2. Read both versions and available context. Explicit cultural system/location labels take SC; explicit outcomes take their relevant theme even when culturally worded. 閱讀雙語及上下文；文化體系或方位優先 SC，明確功效按功能分類。
 3. One primary theme and optional secondary themes; use dominant contextual meaning, then first explicit theme in English file order only as a reproducible fallback, flag ambiguity. 一個主要類別，可有次類；無主次時暫按英文首個明確意義，標記為 REVIEW。
 4. If languages diverge, record category_en/category_zh separately when supported; shared primary is a display convention, not evidence of cultural frequency differences. 雙語歧義另記各語言分類，總表主類不等於文化差異統計。
-5. human_checked records student source verification: Yes = student-verified; No = not yet student-verified. Coding uncertainty is recorded separately. human_checked 記錄學生人工核對狀態：Yes 為已核對，No 為尚未核對；分類疑問另行記錄。
+5. human_checked records manual source verification by the researcher: Yes = personally verified; No = not yet personally verified. Coding uncertainty is recorded separately. human_checked 記錄研究者親自核對原始來源的狀態：Yes 為已核對，No 為尚未核對；分類疑問另行記錄。
 
 ## Translation patterns / 翻譯對應模式
 | Code | Definition and rule / 定義與規則 | Pilot example / 試行例 |
@@ -35,7 +35,7 @@ Unit: one existing bilingual corpus entry; retain its ID, wording and URLs. The 
 Direction unknown: labels describe bilingual relations, not translator intent. If unclear, mark review; EX/RD cannot establish actual addition or omission without source direction. CA takes priority over equivalent wording when a culture-specific concept is central; SS takes priority when core meaning diverges. / 翻譯方向未明，僅描述對應關係；不推斷譯者意圖。若核心意義改變優先 SS，文化特定對應優先 CA，無法判定則歸入 REVIEW。
 
 ## Revision log / 修訂紀錄
-Pilot file: gemstone_pilot_25.csv; prior recorded sampling method random.Random(42).sample(rows,25). Verified by the student. / 依既有試行表及其記錄的抽樣方法，學生已核對。
+Pilot file: gemstone_pilot_25.csv; prior recorded sampling method random.Random(42).sample(rows,25). Manually verified. / 依既有試行表及其記錄的抽樣方法，已人工核對。
 
 | v1.0 issue / 問題 | v1.1 decision / 修訂 | Evidence / 例 |
 |---|---|---|
@@ -94,7 +94,7 @@ Consolidated eligibility, theme boundaries, independent bilingual coding, EX/RD 
 
 Current corpus / 現行語料庫: `corpus.csv` (website V64). / 網站 V64 語料庫。
 
-### Student-approved theme decisions / 學生確認分類
+### Confirmed theme decisions / 已確認的分類
 
 | ID | English | 中文 | Primary |
 |---|---|---|---|
@@ -159,4 +159,4 @@ These are current recorded labels, not fully context-validated findings. The ori
 Removed the unlisted theoretical citation from PL; Schwartz (1992), security, remains its conceptual basis. No coding rules, examples or corpus labels were changed. / 移除 PL 未列入參考書目的理論引註，保留 Schwartz（1992）的安全價值作為概念依據；分類規則、例子及語料標註不變。
 
 ## v2.5 synchronization / 同步紀錄
-Restored the reviewed classification snapshot, retained 300 student source checks, and recorded the four corpus-wide collection dates: 2026-12-02, 2026-12-03, 2026-12-10, 2026-12-11. Individual retrieval dates are not known. / 恢復已審查分類版本，保留300條人工原文核對，記錄全庫四個收集日期；未分配個別語料日期。
+Restored the reviewed classification snapshot, retained 300 manual source checks by the researcher, and recorded the four corpus-wide collection dates: 2026-12-02, 2026-12-03, 2026-12-10, 2026-12-11. Individual retrieval dates are not known. / 恢復已審查分類版本，保留300條人工原文核對，記錄全庫四個收集日期；未分配個別語料日期。
