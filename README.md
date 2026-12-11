@@ -4,48 +4,48 @@
 
 ## Project Overview
 
-This project explores the symbolic meanings associated with gemstones and how these meanings are communicated and translated across Chinese and English cultural contexts. It also examines the relationship between cultural beliefs, translation and commercial practices.
+This project explores the symbolic meanings of gemstones across cultures, examining the relationship between language, cultural beliefs, translation and commercial practices. It investigates how shared human aspirations, such as love, wealth, health and protection, are expressed through different cultural and linguistic frameworks.
 
-The research website combines corpus-based analysis with interactive features, allowing visitors to explore gemstone symbolism through both academic research and an engaging digital experience.
+## Corpus and Methodology
 
-## Live Website
+The project is based on a corpus of 666 English–Chinese entries collected from bilingual websites. A bilingual codebook was developed to classify gemstone symbolism and translation patterns.
 
-[Explore The Secret Language of Gems](https://alana214.github.io/the-secret-language-of-gems/)
-
-## Research Data
-
-- 666 bilingual corpus entries
-- 300 manually verified entries
-- Six thematic categories
-- Five translation correspondence patterns
-- English and Traditional Chinese interface
+The research combines quantitative and qualitative analysis, AI-assisted data collection and annotation, and manual verification of 300 corpus entries.
 
 ## Website Features
 
-- Gemstone Museum
-- Interactive Research Lab
-- Corpus Search and Filtering
-- Interactive Data Visualisations
-- Wishing Pool
-- Gemstone Matching Game
-- Gemstone Hall of Fame
-- Learning Report
-- Codebook and AI Declaration
+- English and Traditional Chinese interfaces
+- Searchable bilingual corpus
+- Category-based filtering
+- Statistical charts and data visualisation
+- Interactive gemstone–theme network
+- Downloadable corpus and codebook
+- Comprehensive bilingual learning report
 
 ## Repository Structure
 
 | File | Description |
 |---|---|
-| `index.html` | Main website, interactive features and learning report |
-| `corpus.csv` | Bilingual corpus and research annotations |
-| `codebook.md` | Classification framework and coding guidelines |
-| `gemstone_ranking.json` | Gemstone ranking data |
-| `README.md` | Project overview and repository guide |
+| `index.html` | Interactive bilingual research website |
+| `gemstone_corpus.csv` | Bilingual corpus containing 666 entries |
+| `codebook_v2.6.md` | Classification framework and annotation guidelines |
 
-## Research and AI Collaboration
+## How to Use
 
-AI assisted with corpus extraction, data organisation, website development and visual design. Human verification, research decisions and critical reflection form an integral part of the project. Further details are available in the Learning Report and AI Declaration on the website.
+Visit the website through GitHub Pages to explore the corpus, interact with the visualisations, switch between English and Traditional Chinese, and access the research findings and downloadable materials.
 
-## Note
+## Data and Attribution
 
-This project examines gemstone symbolism and cultural beliefs for academic and educational purposes. It does not provide medical advice.
+The corpus was compiled from publicly accessible bilingual websites. Source URLs are included in the corpus to facilitate reference and verification. The collected materials are used for academic research and educational purposes, with original content attributed to its respective sources.
+
+## AI Collaboration
+
+AI was used throughout the project to assist with corpus collection, data organisation, classification, analysis and website development. The research process involved continuous communication, manual verification, critical evaluation and repeated revisions.
+
+## A Personal Note
+
+After nearly 100 rounds of revisions, this website has finally taken shape. Creating it has been a challenging but rewarding experience, and I am genuinely happy with the final result.
+
+I hope this project not only offers insights into gemstone symbolism and cross-cultural translation but also sparks your curiosity about the fascinating connections between gemstones, language and culture.
+
+I hope you enjoy exploring this website as much as I enjoyed creating it! 💎
