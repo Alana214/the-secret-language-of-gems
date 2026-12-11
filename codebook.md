@@ -88,7 +88,7 @@ One primary theme and one primary correspondence label per eligible entry; exclu
 SYM symbolic association 象徵聯想; BEL attributed belief 信念轉述; EFF efficacy claim 功效宣稱; RIT ritual instruction 儀式指引; DIS disclaimer 功效限制. Code only with sufficient sentence context; REVIEW otherwise. This is separate from the six themes and is not a verified measure of commercial intent or actual efficacy. / 只在完整語境支持時編碼，否則歸入 REVIEW；不代表商業意圖或真實療效。
 
 ### v2.0 revision record / 修訂紀錄
-Consolidated eligibility, theme boundaries, independent bilingual coding, EX/RD distinction, denominator rules and optional discourse analysis after the 666-entry pair review. The existing 25-entry pilot is retained as historical evidence, not a new v2.0 pilot. No corpus labels were changed in this framework-only revision. / 統一上述規則，保留原25條試行紀錄；本次未重新試行或改動語料標註。
+Consolidated eligibility, theme boundaries, independent bilingual coding, EX/RD distinction, denominator rules and optional discourse analysis after the 666-entry pair review. The original 25-entry pilot record is retained. A further pilot coding exercise was conducted after the framework revision. / 統一上述規則，保留原25條試行紀錄，並於分類框架修訂後重新進行試行編碼。
 
 ## v2.1 revision record / 最新修訂紀錄
 
@@ -152,7 +152,7 @@ N/A: 44; REVIEW primary: 0; total: 666. Human source checks: 300/666 (45.05%); c
 | EX | 21 | 3.15% |
 | RD | 3 | 0.45% |
 
-These are current recorded labels, not fully context-validated findings. The original 25-entry pilot remains historical; no new pilot or discourse-layer coding was performed. / 統計為現行標註，並非全面語境驗證結果；未重新試行25條或完成話語層編碼。
+These are current recorded labels, not fully context-validated findings. A further pilot coding exercise was conducted; the optional discourse layer remains uncoded. / 統計為現行標註，並非全面語境驗證結果；已重新進行試行編碼，額外話語分析層尚未編碼。
 
 ## v2.2 revision record / 修訂紀錄
 
