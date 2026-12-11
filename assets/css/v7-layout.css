@@ -1,0 +1,20 @@
+
+html #home.hero{justify-items:start!important;text-align:left!important;padding-inline:4vw!important;align-content:center!important;grid-template-columns:minmax(0,1fr)!important}
+html #home.hero h1{font-size:clamp(30px,8.2vw,145px)!important;max-width:100%!important;width:max-content!important;margin:12px 0!important;justify-self:start!important;text-align:left!important;white-space:nowrap!important;line-height:1.15!important}
+html[lang="zh-Hant"] #home.hero h1{font-size:clamp(30px,7.5vw,120px)!important}
+html #home.hero :is(.eyebrow,.subtitle,.hero-actions){margin-inline:0!important;justify-self:start!important;text-align:left!important}
+html #home.hero .hero-actions{justify-content:flex-start!important;gap:30px!important}
+html body :is(button,.cta,[role="button"]){border:0!important;box-shadow:none!important}
+html body :is(button,.cta)[aria-pressed=true]{outline:none!important}
+html #home.hero .hero-actions .cta{background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;color:#fff1c9!important;text-shadow:0 2px 6px #15091f,0 0 12px #15091f!important;font-size:clamp(19px,2.1vw,30px)!important;padding:8px 0!important}
+html #home.hero .hero-actions .wish-cta{color:#ffd9f0!important}
+html #home.hero .hero-actions .cta::before{flex-basis:65px!important;height:65px!important}
+html main>:is(#wishing,#matching){padding-inline:4vw!important}
+html main :is(.wish-layout,.matching-stage){display:block!important;width:100%!important;max-width:none!important;background:transparent!important;box-shadow:none!important;backdrop-filter:none!important;border:0!important;padding:12px 0!important}
+html main :is(#wish-options,#match-card .magic-choices){display:grid!important;grid-template-columns:repeat(auto-fit,minmax(min(145px,100%),1fr))!important;grid-auto-flow:row!important;gap:18px 12px!important;width:100%!important;max-width:none!important;align-items:start!important}
+html main :is(#wish-options,#match-card) .magic-option{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;min-width:0!important;width:100%!important;background:none!important;border:0!important;box-shadow:none!important;outline:none!important;padding:8px 0!important;gap:10px!important}
+html main :is(#wish-options,#match-card) .magic-option .cut-gem{width:clamp(90px,10vw,150px)!important;height:clamp(90px,10vw,150px)!important}
+html main :is(#wish-options,#match-card) .magic-option[aria-pressed=true]{text-decoration:underline!important;text-underline-offset:6px!important;color:#ffdc9c!important}
+html main #wish-result{width:100%!important;margin-top:20px!important}
+html body :is(button,.cta):focus-visible{outline:2px solid #ffdc9c!important;outline-offset:4px!important}
+@media(max-width:650px){html #home.hero h1{font-size:clamp(18px,7vw,46px)!important}html[lang="zh-Hant"] #home.hero h1{font-size:clamp(24px,8vw,50px)!important}html main :is(#wish-options,#match-card .magic-choices){grid-template-columns:repeat(3,minmax(0,1fr))!important}html main :is(#wish-options,#match-card) .magic-option .cut-gem{width:76px!important;height:76px!important}}

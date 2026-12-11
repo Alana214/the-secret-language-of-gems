@@ -1,0 +1,1 @@
+html main #wish-options{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:30px 24px!important;}@media(max-width:700px){html main #wish-options{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:24px 16px!important;}}

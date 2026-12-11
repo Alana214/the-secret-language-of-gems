@@ -1,0 +1,20 @@
+
+main>#report{background-color:#19132a!important;background-image:linear-gradient(rgba(25,19,42,.75),rgba(25,19,42,.75)),var(--new-report)!important;background-size:cover,cover!important;background-position:center,center!important;background-repeat:no-repeat,no-repeat!important;background-attachment:fixed,fixed!important;padding-block:clamp(36px,5vw,72px)!important;}
+main>#report::before,main>#report::after{display:none!important;}
+main>#report>h2{max-width:920px;margin:0 auto 32px!important;color:#f5d9aa!important;}
+main>#report article{max-width:920px!important;padding:0!important;margin:0 auto!important;line-height:1.85!important;font-size:17px!important;}
+main>#report article[lang="zh-Hant"]{font-size:18px!important;line-height:1.95!important;}
+main>#report article :is(p,li){color:#f0eaf4!important;text-shadow:none!important;font-size:inherit!important;line-height:inherit!important;max-width:none!important;}
+main>#report article p{margin:0 0 1.15em!important;}
+main>#report article h4{font-size:clamp(26px,3vw,34px)!important;line-height:1.35!important;font-weight:600!important;color:#f5d9aa!important;margin:52px 0 22px!important;padding:0 0 14px!important;border-bottom:1px solid #b69b6b55!important;text-shadow:none!important;}
+main>#report article h4:first-child{margin-top:0!important;}
+main>#report article h5{font:600 21px/1.5 system-ui,sans-serif!important;color:#e5d0f5!important;margin:32px 0 14px!important;text-shadow:none!important;}
+main>#report article :is(ul,ol){padding-left:1.5em!important;margin:12px 0 24px!important;}
+main>#report article li{margin-bottom:8px!important;}
+main>#report article .scroll{overflow-x:auto!important;margin:24px 0 32px!important;}
+main>#report article table{width:100%!important;border-collapse:collapse!important;background:#211a35!important;font-size:15px!important;line-height:1.6!important;}
+main>#report article :is(th,td){white-space:normal!important;overflow-wrap:anywhere!important;padding:12px 14px!important;text-shadow:none!important;color:#f0eaf4!important;border-bottom:1px solid #ffffff20!important;}
+main>#report article th{background:#352947!important;color:#f5d9aa!important;text-align:left!important;}
+main>#report article tbody tr:nth-child(even){background:#ffffff06!important;}
+main>#report article a{color:#e5c5ff!important;overflow-wrap:anywhere!important;text-shadow:none!important;}
+@media(max-width:600px){main>#report article{font-size:16px!important;}main>#report article[lang="zh-Hant"]{font-size:17px!important;}main>#report article h5{font-size:19px!important;}main>#report article :is(td,th){padding:8px!important;}}

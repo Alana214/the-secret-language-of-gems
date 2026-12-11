@@ -1,0 +1,4 @@
+
+html body main section#wishing #wish-options.magic-choices {display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:32px 28px!important;}
+html body main section#wishing #wish-options .magic-option .distinct-gem {width:100%!important;max-width:205px!important;height:clamp(110px,14vw,185px)!important;object-fit:contain!important;}
+@media(max-width:700px){html body main section#wishing #wish-options.magic-choices{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 12px!important;}html body main section#wishing #wish-options .magic-option .distinct-gem{height:100px!important;}}
