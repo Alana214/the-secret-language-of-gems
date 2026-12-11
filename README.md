@@ -54,6 +54,18 @@ The Secret Language of Gems is an interactive bilingual research website featuri
 - A comprehensive bilingual learning report
 - Academic references and original source links
 
+## Technical Implementation
+
+The website is built using HTML, CSS and JavaScript, with a modular file structure to improve code readability and maintainability.
+
+- **HTML:** Website structure, bilingual content and learning report.
+- **CSS:** Visual design, responsive layout, gemstone-inspired backgrounds and animations.
+- **JavaScript:** Interactive visualisations, corpus search and filtering, language switching and interactive learning activities.
+- **CSV:** The bilingual corpus containing 666 entries.
+- **Markdown:** The bilingual codebook documenting the classification framework and coding methodology.
+
+The website is hosted on GitHub Pages and requires no backend server or database.
+
 ## Repository Structure
 
 | File | Description |
