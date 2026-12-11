@@ -1,3 +1,8 @@
 *.html linguist-language=HTML
-*.css linguist-language=CSS linguist-detectable=true linguist-vendored=false linguist-generated=false
-*.js linguist-language=JavaScript linguist-detectable=true linguist-vendored=false linguist-generated=false
+*.css linguist-language=CSS
+*.js linguist-language=JavaScript
+
+assets/** linguist-vendored=false
+assets/** linguist-generated=false
+assets/** linguist-detectable=true
+assets/** linguist-documentation=false
